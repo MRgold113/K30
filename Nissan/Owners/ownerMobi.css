@@ -1,0 +1,279 @@
+@media (max-width: 968px) {
+  /* Header/Menu adjustments */
+  .header {
+    background-color: rgb(255, 255, 255);
+    height: 100px;
+    padding: 10px 20px;
+  }
+  
+  .logo {
+    height: 80px;
+    width: auto;
+    filter: invert(0%);
+  }
+  
+  .menu nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+
+  
+  .menu-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 10px;
+  }
+  
+  .menu-list li {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+  
+  .button-buy {
+    display: none;
+     /* Hide buy button on mobile */
+  }
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 35px;
+    right: 30px;
+  }
+
+  .menu-list {
+    display: none;
+  }
+
+
+  .mobile-menu {
+    position: fixed;
+    visibility: visible;
+    top: 0px;
+    left: 0;
+    right: 0;
+    background: white;
+    height: 100vh;
+    padding: 40px 20px;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 999;
+  }
+
+  .mobile-menu.open {
+    transform: translateY(0);
+  }
+
+  .mobile-menu ul {
+    list-style: none;
+    padding: 20px;
+  }
+
+  .mobile-menu li {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .mobile-menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .mobile-btn {
+    display: inline-block;
+    margin-top: 30px;
+    background: #b7082f;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .close-menu {
+    background: none;
+    border: none;
+    font-size: 28px;
+    float: right;
+    margin-bottom: 20px;
+  }
+  .vehicle-card {
+      flex: 1 1 calc(50% - 20px);
+      max-width: calc(50% - 20px);
+    }
+  .pic-build  {
+      display: none;
+  }
+  .pic-build-tablet {
+      display: block;
+      width: 100%;
+      height: 100%;
+  }
+    
+}
+
+@media (max-width: 480px) {
+
+  body {
+      width: 100%;
+  }
+
+  .header {
+      width: 100%;
+      background-color: rgb(255, 255, 255);
+      padding: 10px 20px;
+  }
+    
+    .logo {
+      height: 70px;
+      width: auto;
+      filter: invert(0%);
+    }
+    
+    .menu nav {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+
+    
+    .menu-list {
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 15px;
+      gap: 10px;
+    }
+    
+    .menu-list li {
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+    
+    .button-buy {
+      display: none;
+       /* Hide buy button on mobile */
+    }
+  
+    .menu-toggle {
+      display: block;
+      position: absolute;
+      top: 35px;
+      right: 30px;
+    }
+  
+    .menu-list {
+      display: none;
+    }
+  
+    
+  
+    .mobile-menu {
+      width: 100%;
+      position: fixed;
+      visibility: visible;
+      top: 0px;
+      left: 0;
+      right: 0;
+      background: white;
+      height: 100vh;
+      padding: 40px 20px;
+      transform: translateY(-100%);
+      transition: transform 0.3s ease-in-out;
+      z-index: 999;
+    }
+  
+    .mobile-menu.open {
+      transform: translateY(0);
+    }
+  
+    .mobile-menu ul {
+      list-style: none;
+      padding: 20px;
+    }
+  
+    .mobile-menu li {
+      padding: 20px 0;
+      border-bottom: 1px solid #ddd;
+    }
+  
+    .mobile-menu a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  
+    .mobile-btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #b7082f;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  
+    .close-menu {
+      background: none;
+      border: none;
+      font-size: 28px;
+      float: right;
+      margin-bottom: 20px;
+    }
+    .vehicle-card {
+        flex: 1 1 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+      }
+  .vehicle-card {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+  .pic-build-mobi {
+      display: block;
+      width: 100%;
+      height: 100%;
+  }
+  .pic-build-tablet {
+      display: none;
+  }
+
+  .choose-nav {
+    display: none; /* Ẩn thanh ngang trên mobile */
+  }
+
+  .mobile-choose-dropdown {
+    display: block; /* Hiển thị dropdown trên mobile */
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px; /* Thêm chút khoảng cách bên dưới dropdown */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    appearance: none; /* Loại bỏ kiểu dáng mặc định của trình duyệt */
+    background-image: url('data:image/svg+xml;charset=UTF-8,<svg fill="%23333" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>'); /* Thêm icon mũi tên xuống */
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 16px;
+  }
+
+
+}
+@media (min-width: 481px) {
+  .choose-nav {
+    display: block; /* Hiển thị thanh ngang trên desktop */
+  }
+
+  .mobile-choose-dropdown {
+    display: none; /* Ẩn dropdown trên desktop */
+  }
+}
+  

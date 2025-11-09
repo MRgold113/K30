@@ -1,0 +1,416 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth !important;
+}
+
+/* ===== MENU STYLE ===== */
+.header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 10px 50px;
+}
+
+.menu nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 100px;
+  width: auto;
+  filter: invert(100%);
+}
+
+.menu-list {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 25px;
+}
+
+.menu-list li {
+  display: inline-block;
+  padding: 8px 10px;
+  transition: all 0.3s ease;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.menu-list li:hover {
+  background-color: #ff2323;
+  border-radius: 20px;
+}
+
+.button-buy a {
+ 
+  color: white;
+}
+
+
+/* ===== SLIDER STYLE ===== */
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 80vh;
+  min-height: 600px;
+}
+
+.slider-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
+  will-change: transform;
+  width: 100% !important; /* Ensure the track always takes full width */
+}
+
+.slide {
+  flex: 0 0 100%;
+  min-width: 100%;
+  height: 100%;
+  background-size: cover; /* This will maintain aspect ratio and cover the area */
+  background-position: center;
+  position: relative;
+}
+
+.slide::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
+}
+
+
+.hero-content {
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  color: white;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-buttons a {
+  padding: 12px 25px;
+  border: 2px solid white;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+  background-color: white;
+  color: black;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: rgba(255,255,255,0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: white;
+}
+
+.nav-controls {
+  position: absolute;
+  bottom: 100px;
+  left: 60px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+  z-index: 3;
+}
+
+.nav-controls button {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  font-size: 20px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.category-menu {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+  z-index: 10;
+}
+
+.category-menu span {
+  color: white;
+  
+  font-weight: 500;
+  cursor: pointer;
+  padding-bottom: 5px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+.category-menu span::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.2s;
+}
+
+.category-menu span:hover::after {
+  width: 100%;
+}
+
+.category-menu span.active {
+  font-weight: bold;
+}
+
+
+.actions-bar {
+  background-color: #d7c8bb;
+  padding: 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.action-item:hover {
+  transform: scale(1.1);
+}
+
+
+.action-icon {
+  font-size: 2em;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.action-label  {
+  font-size: 0.8em;
+  color: #555;
+}
+
+.promotion-banner {
+  background-image: url('/images/car/nissan-vehicle-lineup-inventory.avif'); /* Replace with the actual image URL */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 20px;
+  text-align: left;
+  position: relative;
+  overflow: hidden; /* To contain potential absolute positioned elements */
+}
+
+.promotion-content {
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.promotion-headline {
+  font-size: 2.5em;
+  font-weight:lighter;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.promotion-button {
+  background-color: white;
+  color: #333;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.promotion-button:hover {
+  background-color: #c2c2c2;
+  transition: background-color 0.5s ease;
+}
+
+
+/* Basic arrow styling (you might want to use an icon font) */
+.arrow-icon {
+  font-size: 1.2em;
+}
+
+.video {
+  display: flex;
+  background-color: rgb(250, 246, 239);
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.video-container video {
+
+  margin: 50px 0;
+  width: 100%;
+  max-width: 1600px;
+  border-radius: 10px;
+}
+
+.video-description {
+  
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    color: #000000;/* Đưa nội dung sang trái */
+    text-align: left;         /* Căn chữ sang trái */
+    font-size: 1.2em;
+    width: 100%;
+    max-width: 1600px;
+    padding: 0 20px;           /* Thêm padding ngang nếu cần */
+}
+
+.Video-button {
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 60px;
+  padding: 10px 20px;
+  color: #000000;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.Video-button:hover {
+  background-color: #000000;
+  color: white;
+  transition: background-color 0.5s ease;
+}
+
+.footer {
+  background-color: #1b1b1b;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-social a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 1.5em;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #e60012; /* Nissan red */
+}
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 0.9em;
+  opacity: 0.7;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: black;
+}
+.mobile-menu {
+  visibility: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+

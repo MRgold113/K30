@@ -1,0 +1,22 @@
+header, footer {
+background-color: black;
+height: 5em;
+}
+
+main 
+{
+    background-color: aquamarine;
+    width: 70%;
+    height: 60vh;
+    float: left;
+
+}
+aside {
+    background-color: beige;
+    width: 30%;
+    height: 60vh;
+    float: right;
+}
+footer {
+    clear: both;
+}

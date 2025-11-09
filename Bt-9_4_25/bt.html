@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.smooth {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    padding: 1em 2em ;
+   width: 10em;
+   border-radius: 1.5em;
+    color: white;
+    background-color: #007BFF;
+    
+    
+    /* transition-property: xac dinh thuoc tinh chuyen doi
+    transition-duration : thoi gian chuyen doi mau*/
+}
+.smooth:hover, .smooth:focus{
+    background-color: #ffffff;
+    color: 0#000000;
+    transition-property: background-color, color;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transform: scale(1.05);
+                
+}
+</style>
+<body>
+    <a href="#" class="smooth"> awesomesauce </a>
+</body>
+</html>

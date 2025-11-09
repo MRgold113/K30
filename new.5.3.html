@@ -1,0 +1,80 @@
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Menu, Search, User } from "lucide-react";
+
+const newsData = [
+  {
+    title: "Tổng thống Trump lần đầu tiên phát biểu trước lưỡng viện Quốc hội trong nhiệm kỳ 2",
+    image: "https://via.placeholder.com/800x450",
+    time: "1 giờ trước",
+    category: "Chính trị",
+  },
+  {
+    title: "Arsenal lập hàng loạt kỷ lục, làm rúng động châu Âu nhờ chiến thắng tại Champions League",
+    image: "https://via.placeholder.com/400x250",
+    time: "1 giờ trước",
+    category: "Thể thao",
+  },
+  {
+    title: "Giá vàng nhẫn chạm mốc 93 triệu đồng/lượng",
+    image: "https://via.placeholder.com/400x250",
+    time: "8 phút trước",
+    category: "Kinh tế",
+  },
+  {
+    title: "Cận cảnh tháp không lưu cao nhất Việt Nam ở dự án trọng điểm quốc gia",
+    image: "https://via.placeholder.com/400x250",
+    time: "2 giờ trước",
+    category: "Công nghệ",
+  },
+];
+
+export default function NewsPage() {
+  return (
+    <div className="p-4 max-w-6xl mx-auto">
+      <nav className="flex justify-between items-center py-4 border-b">
+        <div className="text-2xl font-bold text-red-600">BÁO MỚI</div>
+        <div className="relative w-1/3">
+          <input
+            type="text"
+            placeholder="Nhập nội dung tìm kiếm"
+            className="w-full p-2 border rounded-lg"
+          />
+          <Search className="absolute right-2 top-3 text-gray-500" />
+        </div>
+        <div className="flex items-center gap-4">
+          <User className="cursor-pointer" />
+          <Button variant="outline" className="flex items-center gap-2">
+            <Menu /> Menu
+          </Button>
+        </div>
+      </nav>
+      
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+        <div className="md:col-span-2">
+          <Card>
+            <img src={newsData[0].image} alt="News" className="rounded-t-lg" />
+            <CardContent>
+              <h2 className="text-xl font-bold">{newsData[0].title}</h2>
+              <p className="text-gray-500 text-sm">{newsData[0].time} - {newsData[0].category}</p>
+            </CardContent>
+          </Card>
+        </div>
+        <div className="space-y-4">
+          {newsData.slice(1).map((news, index) => (
+            <Card key={index}>
+              <div className="flex gap-4">
+                <img src={news.image} alt="News" className="w-24 h-24 object-cover rounded-l-lg" />
+                <CardContent>
+                  <h3 className="text-lg font-semibold">{news.title}</h3>
+                  <p className="text-gray-500 text-sm">{news.time} - {news.category}</p>
+                </CardContent>
+              </div>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

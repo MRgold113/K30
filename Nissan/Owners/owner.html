@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="owner.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="ownerMobi.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="menu">
+      <nav>
+        <a href="/Nissan/bt.html">
+          <img src="/images/Nissan_2020_logo.svg.png" alt="Nissan_2020_logo" class="logo">
+        </a>
+        <button class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="menu-list">
+          <li><a href="/Nissan/inventory/inventory.html">Vehicles</a></li>
+          <li><a href="/Nissan/Owners/owner.html">Owners</a></li>
+          <li><a href="/Nissan/Dealers/dealers.html">Dealers</a></li>
+          <li class="button-buy"><a href="/Nissan/Build&Price/build.html">Build & Price →</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul>
+        <li><a href="/Nissan/inventory/inventory.html">Vehicles <i class="fas fa-chevron-right"></i></a></li>
+        <li><a href="/Nissan/Owners/owner.html">Owners <i class="fas fa-chevron-right"></i></a></li>
+        <li><a href="/Nissan/Dealers/dealers.html">Dealers <i class="fas fa-chevron-right"></i></a></li>
+      </ul>
+      <a href="/Nissan/Build&Price/build.html" class="mobile-btn">Build & Price →</a>
+    </div>
+    
+  </div>
+    
+    
+      <!-- HERO BANNER -->
+      <div class="promotion-banner owners-hero">
+        <div class="promotion-content">
+          <h1 class="promotion-headline">Welcome, Nissan Owners</h1>
+          <p>Everything you need to keep your Nissan at its best.</p>
+        </div>
+      </div>
+    
+      <!-- OWNERS CONTENT -->
+      <section class="owners-section">
+        <div class="owners-grid">
+    
+          <div class="owner-card">
+            <i class="fas fa-wrench owner-icon"></i>
+            <h3>Service & Maintenance</h3>
+            <p>Book a service, check maintenance schedules, and find trusted service centers.</p>
+            <a href="#" class="owner-link">Schedule Service →</a>
+          </div>
+    
+          <div class="owner-card">
+            <i class="fas fa-file-alt owner-icon"></i>
+            <h3>Owner’s Manuals</h3>
+            <p>Download your vehicle's manual and access helpful how-to guides and videos.</p>
+            <a href="#" class="owner-link">View Manuals →</a>
+          </div>
+    
+          <div class="owner-card">
+            <i class="fas fa-shield-alt owner-icon"></i>
+            <h3>Warranty Information</h3>
+            <p>Check your warranty status and learn about coverage details.</p>
+            <a href="#" class="owner-link">View Warranty →</a>
+          </div>
+    
+          <div class="owner-card">
+            <i class="fas fa-phone-alt owner-icon"></i>
+            <h3>Support & Contact</h3>
+            <p>Need help? Contact Nissan customer support or browse FAQs.</p>
+            <a href="#" class="owner-link">Contact Us →</a>
+          </div>
+    
+        </div>
+      </section>
+    
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-links">
+            <a href="#">About Nissan</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+          <p class="footer-copy">© 2025 Nissan Motor Corporation. All rights reserved.</p>
+          <p class="footer-copy">This website was made by a student at VanLang University </p>
+          <p class="footer-copy">ID: 2474801030057  Name: Tiền Tấn Tài </p>
+        </div>
+      </footer>
+    
+      <script> 
+        document.addEventListener('DOMContentLoaded', function () {
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const closeMenu = document.getElementById('close-menu');
+  
+    // Mở menu
+    menuToggle.addEventListener('click', function () {
+      mobileMenu.classList.add('open');
+    });
+  
+    // Đóng menu
+    closeMenu.addEventListener('click', function () {
+      mobileMenu.classList.remove('open');
+    });
+  
+    // Đóng menu khi click bên ngoài (optional)
+    document.addEventListener('click', function (event) {
+      if (!mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) {
+        mobileMenu.classList.remove('open');
+      }
+    });
+  });
+  
+      </script>
+</body>
+</html>

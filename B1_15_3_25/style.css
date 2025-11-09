@@ -1,0 +1,73 @@
+.box {
+    width: 8cm;
+    height: 20cm;
+    font-size: 100%;
+    font-style: bold;
+    text-align: center;
+    line-height: 100px;
+    margin: 10px;
+}
+h2 {
+    height: fit-content;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    
+    
+}
+p a {
+    text-decoration: none;
+    background-color: yellow;
+    font-size: 30px;
+    padding: 15px 50px;
+    border-radius: 20px;
+    color: red;
+}
+.butten {
+    
+    margin-top: 325px;
+    background-color: #4CAF50;
+}
+.box1 {
+   
+    background-color: red;
+    color: white;
+    font-size: 600%;
+    text-align: center;
+    line-height: 200px;
+}
+.box2 {
+    font-size: 10px;
+    color: white;
+    background-color: blue;
+}
+.box3 {
+    background-color: green;
+}
+.box4 {
+    background-color: yellow;
+}
+.box5 {
+    background-color: pink;
+}
+.box6 {
+    background-color: purple;
+}
+.box7 {
+    background-color: orange;
+}
+.container {
+  background-color: antiquewhite;
+  height: 50cm;
+  
+}
+.boxA {
+    background-color: royalblue;
+    display: flex;
+    justify-content: center;
+}
+.boxB {
+    background-color: darkorange;
+    display: flex;
+    justify-content: center;
+
+}

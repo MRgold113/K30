@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nissan tr</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="stylesMobi.css">
+</head>
+<body>
+
+  <!-- ========== MENU ========== -->
+  <div class="header">
+    <div class="menu">
+      <nav>
+        <a href="#">
+          <img src="/images/Nissan_2020_logo.svg.png" alt="Nissan_2020_logo" class="logo">
+        </a>
+        <button class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="menu-list">
+          <li><a href="/Nissan/inventory/inventory.html">Vehicles</a></li>
+          <li><a href="/Nissan/Owners/owner.html">Owners</a></li>
+          <li><a href="/Nissan/Dealers/dealers.html">Dealers</a></li>
+          <li class="button-buy"><a href="/Nissan/Build&Price/build.html">Build & Price →</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul>
+        <li><a href="/Nissan/inventory/inventory.html">Vehicles <i class="fas fa-chevron-right"></i></a></li>
+        <li><a href="/Nissan/Owners/owner.html">Owners <i class="fas fa-chevron-right"></i></a></li>
+        <li><a href="/Nissan/Dealers/dealers.html">Dealers <i class="fas fa-chevron-right"></i></a></li>
+      </ul>
+      <a href="/Nissan/Build&Price/build.html" class="mobile-btn">Build & Price →</a>
+    </div>
+    
+  </div>
+
+  <!-- ========== SLIDER ========== -->
+  <div class="slider-wrapper">
+    <div class="slider-track" id="sliderTrack"></div>
+    <div class="hero-content" id="heroContent"></div>
+
+    <div class="nav-controls">
+      <div class="dots" id="dots"></div>
+      <button onclick="prevSlide()">&#10094;</button>
+      <button onclick="nextSlide()">&#10095;</button>
+    </div>
+
+    <div class="category-menu">
+      <span data-category="suv">Crossover & SUVs</span>
+      <span data-category="cars">Cars</span>
+      <span data-category="trucks">Trucks</span>
+      <span data-category="sports">Sports Cars</span>
+      <span data-category="electric">Electric Cars</span>
+    </div>
+  </div>
+
+  <div class="actions-bar">
+    <div class="action-item">
+      <a href="/Nissan/Build&Price/build.html" class="action-link">
+        <div class="action-icon"><i class="fas fa-cog"></i></div>
+        <div class="action-label"> Build & Price</div>
+      </a>
+    </div>
+    <div class="action-item">
+      <a href="/Nissan/inventory/inventory.html" class="action-link">
+      <div class="action-icon"><i class="fas fa-search"></i></div>
+      <div class="action-label">Search Inventory</div>
+    </a>
+    </div>
+    <div class="action-item">
+      <div class="action-icon"><i class="fas fa-percentage"></i></div>
+      <div class="action-label">View Offers</div>
+    </div>
+    <div class="action-item">
+      <div class="action-icon"><i class="fas fa-calculator"></i></div>
+      <div class="action-label">Estimate Payments</div>
+    </div>
+  </div>
+
+  <div class="promotion-banner">
+    <div class="promotion-content">
+      <h1 class="promotion-headline">Get the Nissan you want free from new tariffs.</h1>
+      <a href="/Nissan/inventory/inventory.html" class="promotion-button">
+        View Inventory →
+      </a>
+    </div>
+  </div>
+
+  <div class="video">
+    <div class="video-container">
+      <video autoplay muted loop playsinline>
+        <source src="/images/car/Nissan_HomePage_Cutdown_EN_3.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video.
+      </video>
+    </div>
+    <div class="video-description">
+      <h2>The All-New 2025 Nissan Armada®</h2>
+      <a href="#" class="Video-button">
+        Learn More →
+      </a>
+    </div>
+  </div>
+  
+  <footer class="footer">
+    <div class="footer-container">
+    
+      <div class="footer-links">
+        <a href="#">About Nissan</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p class="footer-copy">© 2025 Nissan Motor Corporation. All rights reserved.</p>
+      <p class="footer-copy">This website was made by a student at VanLang University </p>
+      <p class="footer-copy">ID: 2474801030057  Name: Tiền Tấn Tài </p>
+    </div>
+  </footer>
+    <script src="Java.js"></script>
+
+</body>
+</html>

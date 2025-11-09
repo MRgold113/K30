@@ -1,0 +1,57 @@
+*{
+    margin: 0;  
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+nav {
+    background-color: black;
+    padding: 16px ;
+    display: flex;
+}
+
+nav ul {
+
+    margin-top: 20px;
+    list-style: none;
+    display: flex;
+    
+    
+}
+
+nav ul li{
+    display: flex;
+    margin: 0 10px;
+    
+   
+}
+
+nav ul li a {
+    
+        text-decoration: none; /* */
+        text-transform: uppercase;/* Viet hoa cac chu*/
+        color: rgb(255, 255, 255); 
+        font-weight: bold; /* Loai chu */
+       
+}
+.logo {
+    
+   display: flex;
+   right: 100px;
+   height: 90px ;
+   
+    
+}
+    
+
+
+   
+  
+  
+    
+  
+    
+
+
+

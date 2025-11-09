@@ -1,0 +1,56 @@
+html, body {
+    overflow-x: hidden;
+    height: 100%;
+}
+body {
+    background: white; 
+    padding: 0;
+    margin: 0;
+    font-family: Georgia, Arial, serif;
+}
+.header {
+   display: block;
+   margin: 0;
+   width: 100%;
+    max-width: 100%;
+    box-shadow: none;
+    background-color: brown;
+    position: fixed;
+    height: 60px !important;
+    overflow : hidden;
+    z-index: 10;
+
+}
+#SidebarMenu {
+    height: 100%;
+    position: fixed;
+    left: 0;
+    width: 250px;
+    margin-top: 60px;
+    transform: translateX(-250px);
+    transition: transform 250ms ease-in-out;
+    background: #111;
+}
+
+.sidebarMenuInner {
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid #151515;
+}
+
+.sidebarMenuInner  li {
+    list-style: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #151515;
+}
+
+.sidebarMenuInner li span {
+    display: block;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+}
+

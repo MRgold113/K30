@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    background-color: #4d7be7;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 10px; /* Bo tròn menu */
+    display: inline-block; /* Thu menu vừa với chữ */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Căn giữa menu */
+    gap: 10px; /* Khoảng cách giữa các mục */
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+    border-radius: 8px; /* Bo tròn góc */
+    transition: background 0.3s;
+    white-space: nowrap; /* Không xuống dòng */
+}
+
+nav ul li:hover a {
+    background-color: #ffffff;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    list-style: none;
+    padding: 5px 0;
+    margin: 0;
+    min-width: 160px; /* Chiều rộng tối thiểu */
+    border-radius: 10px; /* Bo tròn dropdown */
+    overflow: hidden;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Đổ bóng */
+}
+
+.dropdown-menu li a {
+    padding: 10px 15px;
+    display: block;
+    border-radius: 0; /* Không bo góc con */
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out; /* Hiệu ứng xuất hiện */
+}
+
+/* Hiệu ứng dropdown */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,106 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Căn giữa form */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+/* Hộp đăng nhập */
+.login-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 320px;
+    overflow: hidden;
+}
+
+/* Tiêu đề */
+h2 {
+    margin-bottom: 20px;
+    color: white;
+    background: #4caf50;
+    padding: 15px;
+    border-radius: 0;
+    width: 120%;
+    text-align: center;
+    margin: -25px -25px 20px -25px;
+}
+
+/* Ô nhập */
+.input-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.input-container i {
+    background: #4caf50;
+    color: white;
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.input-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Nút login */
+button {
+    width: 100%;
+    background: #4caf50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Quên mật khẩu */
+.forgot {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.forgot a {
+    color: #4caf50;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Đăng ký */
+.register {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #4caf50;
+    font-weight: bold;
+    text-decoration: none;
+}

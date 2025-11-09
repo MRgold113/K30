@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="inventory.css">
+    <link rel="stylesheet" href="inventoryMobi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="header">
+        <div class="menu">
+            <nav>
+                <a href="/Nissan/bt.html">
+                    <img src="/images/Nissan_2020_logo.svg.png" alt="Nissan_2020_logo" class="logo">
+                </a>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="menu-list">
+                    <li><a href="inventory.html">Vehicles</a></li>
+                    <li><a href="/Nissan/Owners/owner.html">Owners</a></li>
+                    <li><a href="/Nissan/Dealers/dealers.html">Dealers</a></li>
+                    <li class="button-buy"><a href="/Nissan/Build&Price/build.html">Build & Price →</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="close-menu" id="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="inventory.html">Vehicles <i class="fas fa-chevron-right"></i></a></li>
+                <li><a href="/Nissan/Owners/owner.html">Owners <i class="fas fa-chevron-right"></i></a></li>
+                <li><a href="/Nissan/Dealers/dealers.html">Dealers <i class="fas fa-chevron-right"></i></a></li>
+            </ul>
+            <a href="/Nissan/Build&Price/build.html" class="mobile-btn">Build & Price →</a>
+        </div>
+    </div>
+
+    <div class="category-tabs">
+        <button class="tab-button active" data-category="Crossover">Crossovers / SUVs</button>
+        <button class="tab-button" data-category="Cars">Cars</button>
+        <button class="tab-button" data-category="Electric">Electric Vehicles</button>
+        <button class="tab-button" data-category="Trucks">Trucks</button>
+        <button class="tab-button" data-category="Sports">Sports Cars</button>
+    </div>
+
+    <div class="vehicle-sections-container">
+        <section class="vehicle-section active" id="Crossover">
+            <h2>Crossovers / SUVs</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/kicks-m.webp" alt="Kicks">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Kicks®</h3>
+                        <p class="starting-price">Starting at <strong>$21,830</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-rogue-v3-m.webp" alt="Rogue">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Rogue®</h3>
+                        <p class="starting-price">Starting at <strong>$28,590</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-pathfinder-m.webp" alt="Pathfinder">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Pathfinder®</h3>
+                        <p class="starting-price">Starting at <strong>$36,400</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-murano-m-v3.webp" alt="Murano">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Murano®</h3>
+                        <p class="starting-price">Starting at <strong>$40,470</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-armada-m.webp" alt="Armada">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Armada®</h3>
+                        <p class="starting-price">Starting at <strong>$28,590</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section active" id="Cars">
+            <h2>Cars</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-versa-m.webp" alt="Versa">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Versa®</h3>
+                        <p class="starting-price">Starting at <strong>$17,190</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-sentra-m-v3.webp" alt="Sentra">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Sentra®</h3>
+                        <p class="starting-price">Starting at <strong>$21,590</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-altima-m.webp" alt="Altima">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Altima®</h3>
+                        <p class="starting-price">Starting at <strong>$27,000</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section active" id="Electric">
+            <h2>Electric Vehicles</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-ariya-m-v2.webp" alt="Nissan ARIYA">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025 - Electric Vehicles</span>
+                        <h3 class="model-name">Nissan ARIYA</h3>
+                        <p class="starting-price">Starting at <strong>$39,770</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-leaf-m.webp" alt="Nissan LEAF">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025 - Electric Vehicles</span>
+                        <h3 class="model-name">Nissan LEAF</h3>
+                        <p class="starting-price">Starting at <strong>$28,140</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section" id="Sports">
+            <h2>Sports Cars</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-z-m.jpg" alt="Nissan Z">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Nissan Z®</h3>
+                        <p class="starting-price">Starting at <strong>$42,970</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-gt-r-m.webp" alt="GT-R">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2024</span>
+                        <h3 class="model-name">GT-R™</h3>
+                        <p class="starting-price">Starting at <strong>$121,090</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section active" id="Trucks">
+            <h2>Trucks</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-frontier-crew-cab-v3-m.jpg" alt="Frontier">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Frontier®</h3>
+                        <p class="starting-price">Starting at <strong>$32,050</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section" id="Sports">
+            <h2>Sports Cars</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-z-m.jpg" alt="Nissan Z">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Nissan Z®</h3>
+                        <p class="starting-price">Starting at <strong>$42,970</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-gt-r-m.webp" alt="GT-R">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2024</span>
+                        <h3 class="model-name">GT-R™</h3>
+                        <p class="starting-price">Starting at <strong>$121,090</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="vehicle-section active" id="Sports">
+            <h2>Sports Cars</h2>
+            <div class="vehicle-cards vehicle-grid">
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-z-m.jpg" alt="Nissan Z">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2025</span>
+                        <h3 class="model-name">Nissan Z®</h3>
+                        <p class="starting-price">Starting at <strong>$42,970</strong></p>
+                    </div>
+                </a>
+                <a href="#" class="vehicle-card">
+                    <div class="Vehicle-image">
+                        <img src="/images/car/Build/nissan-gt-r-m.webp" alt="GT-R">
+                    </div>
+                    <div class="vehicle-details">
+                        <span class="model-year">2024</span>
+                        <h3 class="model-name">GT-R™</h3>
+                        <p class="starting-price">Starting at <strong>$121,090</strong></p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#">About Nissan</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p class="footer-copy">© 2025 Nissan Motor Corporation. All rights reserved.</p>
+            <p class="footer-copy">This website was made by a student at VanLang University </p>
+            <p class="footer-copy">ID: 2474801030057 &nbsp;Name: Tiền Tấn Tài </p>
+        </div>
+    </footer>
+
+    <script src="Javainventory.js"></script>
+</body>
+</html>

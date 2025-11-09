@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    nav
+    {
+        background-color: chocolate;
+        padding: 0.5px;
+        color: white;
+        
+        
+        
+    } /* Tao khung hinh chu nhat  */
+
+    nav p
+    {
+        margin: right;
+    }
+    nav ul
+    {
+     margin-top: 50px;
+     list-style: none ;
+        display: flex;
+     
+     
+    }/* Canh Chu cai vao hang giua */
+
+     nav ul li
+    {
+      display: inline; 
+      margin-right: 100px;
+      margin-top: 11px;
+      
+      
+    } /* cho cac chu thanh hang ngang va cach nhau 20px*/
+
+    nav ul li a 
+    {
+        
+        text-decoration: none; /* */
+        text-transform: uppercase;/* Viet hoa cac chu*/
+        color: beige; 
+        font-weight: bold; /* Loai chu */
+        border: solid white;
+        padding: 20px 110px; /* 5px la cua tren duoi, 15px la cua trai phai  */
+        border-radius: 30px ; /* Lam tron khung vien */
+    }
+    nav ul li a:hover
+    {
+        color: black;
+        background-color: white;
+
+    }
+    
+    nav .logo
+    {
+       display: flex;
+        width: 100px;
+        height: 100px;
+        
+    }/* phai co " . " thi may moi hieu kich thuoc logo */ 
+    
+        
+    /* chen logo vao khung*/
+
+</style>
+</head>
+
+<body>
+   <nav>
+    
+    <p> <img src="images/unnamed.png" alt="" class = "logo"> 
+    </p>
+     <ul>
+        
+
+        <li> <a href="#">Home</a></li>
+        <li> <a href="#">About</a></li>
+        <li> <a href="#">Contant</a></li>
+        <li> <a href="#">News</a></li>
+        
+
+     </ul>
+   </nav>
+</body>
+</html>
